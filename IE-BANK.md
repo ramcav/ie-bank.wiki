@@ -46,6 +46,14 @@ The following requirements were set as constraints for a successful system deplo
 
 * The project must be deployed in the User Acceptance Testing (UAT) environment.
 
+## Development and Version Control
+
+The GitHub repository is structured into four distinct branches: main, frontend, backend, and infrastructure, each corresponding to a specific service (except for the main branch). Development work is carried out within the respective service branches.
+
+A pull request (PR) strategy is employed to ensure code quality and stability. Developers create PRs to merge changes from the service branches into the protected main branch. This strategy ensures that code is thoroughly tested and requires merge conflicts to be solved to enforce quality. Once changes are merged into main, they are considered production-ready.
+
+To test the holistic application, developers merge updates from main back into their respective service branches, ensuring that the services remain in sync with the latest stable version of the application. This cyclical process promotes continuous integration while maintaining a clean and reliable codebase. This is crucial, as code will only be considered production-ready (and mergeable) if it matches the current state of main.
+
 ## General System Description
 
 ### System Context
