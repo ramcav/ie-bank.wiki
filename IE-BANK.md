@@ -66,6 +66,8 @@ The backend will host an API that will handle the logic of the system, including
 
 ![IE-BANK INFRASTRUCTURE ARCHITECTURE DESIGN](https://github.com/ramcav/ie-bank/blob/main/DIAGRAM_ARCHI.drawio.png?raw=true)
 
+The proposed architecture leverages
+
 ### Environment Desgign
 
 ### Release Strategy
