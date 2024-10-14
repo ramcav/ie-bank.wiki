@@ -64,6 +64,8 @@ The backend will host an API that will handle the logic of the system, including
 
 ### Infrastructure Architecture Design
 
+
+
 ### Environment Desgign
 
 ### Release Strategy
