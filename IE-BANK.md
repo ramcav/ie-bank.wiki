@@ -410,8 +410,9 @@ Here, use case and sequential models, as well as entity relationship diagrams an
 | Post-Conditions | The account information is updated in the system. |
 | Business Rules | The account number cannot be updated. The account status remains unchanged. |
 
-
-![UC 2.](https://github.com/ramcav/ie-bank/blob/main/use_case_2.drawio.png?raw=true)
+<div align="center">
+  <img src="https://github.com/ramcav/ie-bank/blob/main/use_case_2.drawio.png?raw=true" alt="UC 2">
+</div>
 
 ### Use Case 3. Delete Account
 
@@ -424,7 +425,9 @@ Here, use case and sequential models, as well as entity relationship diagrams an
 | Post-Conditions | The account is deleted from the system. |
 | Business Rules | The account balance is set to zero. The account status is set to Inactive. The object is destroyed. |
 
-![UC 3.](https://github.com/ramcav/ie-bank/blob/main/use_case_3.drawio.png)
+<div align="center">
+  <img src="https://github.com/ramcav/ie-bank/blob/main/use_case_3.drawio.png?raw=true" alt="UC 3">
+</div>
 
 ### Use Case 4. Retrieve Accounts
 
@@ -437,7 +440,9 @@ Here, use case and sequential models, as well as entity relationship diagrams an
 | Post-Conditions | The user can view the list of accounts in the system. |
 | Business Rules | The account information is displayed in a tabular format. The account balance is shown in the account currency. |
 
-![UC 4.](https://github.com/ramcav/ie-bank/blob/main/use_case_4.drawio.png?raw=true)
+<div align="center">
+  <img src="https://github.com/ramcav/ie-bank/blob/main/use_case_4.drawio.png?raw=true" alt="UC 4">
+</div>
 
 ### Use Case 5. View Home Page
 
@@ -450,19 +455,25 @@ Here, use case and sequential models, as well as entity relationship diagrams an
 | Post-Conditions | The user can view information about the bank and its services. |
 | Business Rules | The home page provides links to other pages of the website. The home page is accessible to all users. |
 
-![UC 5.](https://github.com/ramcav/ie-bank/blob/main/use_case_5.drawio.png?raw=true)
+<div align="center">
+  <img src="https://github.com/ramcav/ie-bank/blob/main/use_case_5.drawio.png?raw=true" alt="UC 5">
+</div>
 
 ### Entity Relationship Diagram
 
 The ER diagram is composed of a single entity, the Account entity, which contains the following attributes:
 
-![ERD](https://github.com/ramcav/ie-bank/blob/main/Screenshot%202024-10-14%20at%2021.44.02.png?raw=true)
+<div align="center">
+  <img src="https://github.com/ramcav/ie-bank/blob/main/Screenshot%202024-10-14%20at%2021.44.02.png?raw=true" alt="ERD">
+</div>
 
 ### Data Flow Diagram
 
 The data flow diagram shows the flow of data between the different components of the system, modelling the interaction between the user, the system, and the database.
 
-![DFD](https://github.com/ramcav/ie-bank/blob/main/data_flow_diagram.drawio.png?raw=true)
+<div align="center">
+  <img src="https://github.com/ramcav/ie-bank/blob/main/data_flow_diagram.drawio.png?raw=true" alt="DFD">
+</div>
 
 In this case, operations are straightforward, as the user can only perform CRUD operations on the account entity.
 
