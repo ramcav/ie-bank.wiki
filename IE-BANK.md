@@ -393,9 +393,11 @@ Here, use case and sequential models, as well as entity relationship diagrams an
 | Post-Conditions | A new account is created in the system. |
 | Business Rules | The account number is generated automatically. The account status is set to Active by default. 
 
-<center
-![UC 1.](https://github.com/ramcav/ie-bank/blob/main/use_case_1.drawio.png?raw=true)
-</center>
+
+<div align="center">
+  <img src="https://github.com/ramcav/ie-bank/blob/main/use_case_1.drawio.png?raw=true" alt="UC 1">
+</div>
+
 
 ### Use Case 2. Update Account
 
