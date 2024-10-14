@@ -56,6 +56,10 @@ A pull request (PR) strategy is employed to ensure code quality and stability. D
 
 To test the holistic application, developers merge updates from main back into their respective service branches, ensuring that the services remain in sync with the latest stable version of the application. This cyclical process promotes continuous integration while maintaining a clean and reliable codebase. This is crucial, as code will only be considered production-ready (and mergeable) if it matches the current state of main.
 
+You can see the flow of the CI/CD pipeline developed below:
+
+![GH_FLOW](https://github.com/ramcav/ie-bank/blob/main/GITHUB.drawio.png?raw=true)
+
 ## General System Description
 
 ### System Context
