@@ -393,7 +393,7 @@ Here, use case and sequential models, as well as entity relationship diagrams an
 | Post-Conditions | A new account is created in the system. |
 | Business Rules | The account number is generated automatically. The account status is set to Active by default. 
 
-
+![UC 1.](https://github.com/ramcav/ie-bank/blob/main/use_case_1.drawio.png?raw=true)
 
 ### Use Case 2. Update Account
 
@@ -406,6 +406,8 @@ Here, use case and sequential models, as well as entity relationship diagrams an
 | Post-Conditions | The account information is updated in the system. |
 | Business Rules | The account number cannot be updated. The account status remains unchanged. |
 
+![UC 2.](https://github.com/ramcav/ie-bank/blob/main/use_case_2.drawio.png?raw=true)
+
 ### Use Case 3. Delete Account
 
 | Use Case Name | Delete Account |
@@ -416,6 +418,8 @@ Here, use case and sequential models, as well as entity relationship diagrams an
 | Pre-Conditions | An existing account must be selected for deletion. |
 | Post-Conditions | The account is deleted from the system. |
 | Business Rules | The account balance is set to zero. The account status is set to Inactive. The object is destroyed. |
+
+![UC 3.](https://github.com/ramcav/ie-bank/blob/main/use_case_3.drawio.png)
 
 ### Use Case 4. Retrieve Accounts
 
@@ -428,6 +432,8 @@ Here, use case and sequential models, as well as entity relationship diagrams an
 | Post-Conditions | The user can view the list of accounts in the system. |
 | Business Rules | The account information is displayed in a tabular format. The account balance is shown in the account currency. |
 
+![UC 4.](https://github.com/ramcav/ie-bank/blob/main/use_case_4.drawio.png?raw=true)
+
 ### Use Case 5. View Home Page
 
 | Use Case Name | View Home Page |
@@ -439,13 +445,19 @@ Here, use case and sequential models, as well as entity relationship diagrams an
 | Post-Conditions | The user can view information about the bank and its services. |
 | Business Rules | The home page provides links to other pages of the website. The home page is accessible to all users. |
 
+![UC 5.](https://github.com/ramcav/ie-bank/blob/main/use_case_5.drawio.png?raw=true)
+
 ### Entity Relationship Diagram
 
 The ER diagram is composed of a single entity, the Account entity, which contains the following attributes:
 
+![ERD](https://github.com/ramcav/ie-bank/blob/main/Screenshot%202024-10-14%20at%2021.44.02.png?raw=true)
+
 ### Data Flow Diagram
 
 The data flow diagram shows the flow of data between the different components of the system, modelling the interaction between the user, the system, and the database.
+
+![DFD](https://github.com/ramcav/ie-bank/blob/main/data_flow_diagram.drawio.png?raw=true)
 
 In this case, operations are straightforward, as the user can only perform CRUD operations on the account entity.
 
@@ -563,3 +575,5 @@ Currently, there are no integrations test cases as there are minimal integration
 ### Current Test Coverage
 
 The current test coverage for the IE Bank project includes unit tests for the backend API services and functional tests for the frontend components. The unit tests cover the core functionality of the backend services, such as creating, updating, deleting, and retrieving account objects. The functional tests validate the frontend components, such as the home page and account management features. Below, the results of the current test coverage are presented:
+
+![testing](https://github.com/ramcav/ie-bank/blob/main/Screenshot%202024-10-14%20at%2022.08.02.png?raw=true)
