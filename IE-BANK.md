@@ -594,6 +594,6 @@ Currently, there are no integrations test cases as there are minimal integration
 
 ### Current Test Coverage
 
-The current test coverage for the IE Bank project includes unit tests for the backend API services and functional tests for the frontend components. The unit tests cover the core functionality of the backend services, such as creating, updating, deleting, and retrieving account objects. The functional tests validate the frontend components, such as the home page and account management features. Below, the results of the current test coverage are presented:
+The current test coverage for the IE Bank project includes unit tests for the backend API services. The unit tests cover the core functionality of the backend services, such as creating, updating, deleting, and retrieving account objects. Frontend tests are pending. Below, the results of the current test coverage are presented:
 
 ![testing](https://github.com/ramcav/ie-bank/blob/main/Screenshot%202024-10-14%20at%2022.08.02.png?raw=true)
